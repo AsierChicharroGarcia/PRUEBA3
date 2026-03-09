@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+html {
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+  background: #fafaf9;
+  color: #1c1917;
+}
+
+.font-display { font-family: var(--font-display); }
+
+/* Gradient accent text */
+.text-gradient {
+  background: linear-gradient(135deg, #16a34a 0%, #0891b2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Tool cards */
+.card {
+  @apply bg-white border border-stone-200 rounded-2xl transition-all duration-200;
+}
+.card:hover {
+  @apply border-brand-300 shadow-lg shadow-brand-50 -translate-y-0.5;
+}
+
+/* Code blocks in blog posts */
+pre {
+  @apply bg-stone-900 text-green-300 rounded-xl p-4 overflow-x-auto text-sm my-4;
+}
+
+/* Affiliate banner */
+.affiliate-note {
+  @apply inline-flex items-center gap-1.5 text-xs font-medium text-amber-700 bg-amber-50 border border-amber-200 px-3 py-1 rounded-full;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #fafaf9; }
+::-webkit-scrollbar-thumb { background: #d6d3d1; border-radius: 99px; }
+
+/* Focus ring */
+*:focus-visible {
+  outline: 2px solid #16a34a;
+  outline-offset: 2px;
+}

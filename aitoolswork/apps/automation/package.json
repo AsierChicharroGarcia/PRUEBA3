@@ -1,0 +1,12 @@
+{
+  "name": "automation",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.20.7",
+    "mysql2": "^3.9.7",
+    "dotenv": "^16.4.5",
+    "googleapis": "^140.0.0"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "aitoolswork",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --workspace=apps/web",
+    "build": "npm run build --workspace=apps/web",
+    "generate:post": "node apps/automation/content-gen/generate-post.mjs",
+    "generate:script": "node apps/automation/youtube-scripts/generate-script.mjs",
+    "seo:track": "node apps/automation/seo-tracker/tracker.mjs"
+  }
+}
